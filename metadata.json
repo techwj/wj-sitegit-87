@@ -1,0 +1,59 @@
+{
+  "siteId": "living-room-storage-remote-magazine-misc",
+  "generatedAt": "2026-06-04T11:33:51.920225",
+  "categories": [
+    "beginner-living-room-storage-remote-magazine-misc",
+    "advanced-living-room-storage-remote-magazine-misc",
+    "tips-living-room-storage-remote-magazine-misc",
+    "history-living-room-storage-remote-magazine-misc",
+    "trending-living-room-storage-remote-magazine-misc",
+    "tutorials-living-room-storage-remote-magazine-misc"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-living-room-storage-remote-magazine-misc",
+      "category_name": "Beginner Living Room Storage Remote Magazine Misc"
+    },
+    {
+      "category_slug": "advanced-living-room-storage-remote-magazine-misc",
+      "category_name": "Advanced Living Room Storage Remote Magazine Misc"
+    },
+    {
+      "category_slug": "tips-living-room-storage-remote-magazine-misc",
+      "category_name": "Living Room Storage Remote Magazine Misc Tips"
+    },
+    {
+      "category_slug": "history-living-room-storage-remote-magazine-misc",
+      "category_name": "Living Room Storage Remote Magazine Misc History"
+    },
+    {
+      "category_slug": "trending-living-room-storage-remote-magazine-misc",
+      "category_name": "Trending Living Room Storage Remote Magazine Misc"
+    },
+    {
+      "category_slug": "tutorials-living-room-storage-remote-magazine-misc",
+      "category_name": "Living Room Storage Remote Magazine Misc Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "living-room-storage-remote-magazine-misc",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "centered",
+    "site_title": "Living Room Storage Remote Magazine Misc Central",
+    "articles_per_row": 1
+  }
+}
